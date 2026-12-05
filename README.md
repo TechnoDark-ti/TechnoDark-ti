@@ -11,8 +11,8 @@
 
 ```text
 ╭──────────────────────────────────────────────────────────────────╮
-│  MÁRCIO MODA - TECHNODARK                                       │
-│  Software Developer · Systems · Linux · AI · GameDev            │
+│  MÁRCIO MODA - TECHNODARK                                        │
+│  Software Developer · Systems · Linux · AI · GameDev             │
 ╰──────────────────────────────────────────────────────────────────╯
 
 $ neofetch
@@ -62,7 +62,7 @@ I want to understand how things work — and build them.
 │  [01] PMS                                                       │
 │       Hotel management System                                   │
 │       Vue.js · Laravel · PostgreSQL                             │
-│       STATUS █░░░░░░░░░░░░░░░░░░ DEVELOPMENT                    │
+│       STATUS █████░░░░░░░░░░░░░░ DEVELOPMENT                    │
 │                                                                 │
 │  [02] ERP                                                       │
 │       Business Management System                                │
@@ -75,6 +75,27 @@ I want to understand how things work — and build them.
 │       STATUS █████████████████░ DEVELOPMENT                     │
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
+
+┌─ TECHNODARK GAMES STUDIO────────────────────────────────────────┐
+│                                                                 │
+│  [04] PROJECT SÊNENSES                                          │
+│       Horror Futurist SCI-I Stealth TPS/FPS                     │
+│       Cry Engine 5 · C++ · Linux/Windows                        │
+│       STATUS ███░░░░░░░░░░░░░░░░ DEVELOPMENT                    │
+│                                                                 │
+│  [05] NOITES AMAZÔNICAS                                         │
+│       Business Management System                                │
+│       Cry Engine 5 · C++ · Linux/Windows                        │
+│       STATUS ██░░░░░░░░░░░░░░░░ DEVELOPMENT                     │
+│                                                                 │
+│  [03] Native From Country                                       │
+│       Point of Sale & financial control                         │
+│       Godot Engine · GDScript                                   │
+│       STATUS █████░░░░░░░░░░░░░ DEVELOPMENT                     │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+
 ```
 ---
 
@@ -148,7 +169,7 @@ AI / COMPUTER VISION
 
 GAMEDEV
 
-  Godot · GDScript
+  Godot Engine · GDScript  · CryEngine
 ```
 
 > The technologies above are tools.
@@ -170,21 +191,6 @@ GAMEDEV
 05. Build things that solve real problems.
 
 06. Keep improving the system — and myself.
-```
-
----
-
-## `~/activity`
-
-```text
-$ journalctl -u technodark --no-pager
-
-Oct 2026  [INFO] Falcon ecosystem under development
-Oct 2026  [INFO] ERP architecture evolving
-Oct 2026  [INFO] PDV development active
-Oct 2026  [INFO] Backend stack: Laravel / Node.js
-Oct 2026  [INFO] Computer Vision research ongoing
-Oct 2026  [INFO] Linux environment operational
 ```
 
 ---
