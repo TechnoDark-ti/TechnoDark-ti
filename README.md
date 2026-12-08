@@ -76,7 +76,7 @@ I want to understand how things work — and build them.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 
-┌─ TECHNODARK GAMES STUDIO────────────────────────────────────────┐
+┌─ TECHNODARK GAMES STUDIO ───────────────────────────────────────┐
 │                                                                 │
 │  [04] PROJECT SÊNENSES                                          │
 │       Horror Futurist SCI-I Stealth TPS/FPS                     │
